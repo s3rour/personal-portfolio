@@ -3,94 +3,202 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Portfolio</title>
+  <title>Christopher Serour — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="site-header">
     <div class="container header-inner">
-      <div>
+      <div class="header-copy">
+        <p class="eyebrow">Web &amp; game development</p>
         <h1>Christopher Serour</h1>
-        <p>Web development student building projects with a calm, modern style.</p>
-        <nav class="main-nav">
+        <p class="lede">I build fast, well-structured front ends and game systems — then take it to the track on weekends.</p>
+        <nav class="main-nav" aria-label="Primary">
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
           <a href="#activities">Activities</a>
           <a href="#contact">Contact</a>
         </nav>
       </div>
       <div class="hero-image-wrap">
-        <img class="hero-image hover-scale" src="img/me.jpg" alt="Portrait illustration">
+        <img class="hero-image" src="img/me.jpg" alt="Portrait of Christopher Serour">
       </div>
     </div>
   </header>
 
-  <main class="container">
-    <section id="about" class="section-card">
-      <h2>About Me</h2>
-      <p>Hello! I am a web development student working on portfolio projects for my college course. I am currently learning HTML and CSS and I am excited to share the websites I create.</p>
+  <main id="main" class="container">
+
+    <section id="about" class="section-card reveal">
+      <p class="eyebrow">About</p>
+      <h2>Building things that hold up under load</h2>
+      <p>I'm a web development student who likes shipping real, working software more than talking about it — from motion-heavy marketing sites to server-side systems for a Roblox game with a couple thousand lines of Luau behind it. Right now I'm sharpening my front-end fundamentals in coursework while running longer builds on the side.</p>
     </section>
 
-    <section id="skills" class="section-card">
-      <h2>Programming Languages</h2>
+    <section id="skills" class="section-card reveal">
+      <p class="eyebrow">Skills</p>
+      <h2>Languages I work in</h2>
       <ul class="skill-list">
         <li class="skill-item skill-c">
+          <img class="skill-icon" src="img/c.png" alt="" aria-hidden="true">
           <span>C</span>
-          <img class="skill-icon hover-scale" src="img/c.png" alt="C icon">
         </li>
         <li class="skill-item skill-lua">
-          <span>LUA</span>
-          <img class="skill-icon hover-scale" src="img/lua.png" alt="Lua icon">
+          <img class="skill-icon" src="img/lua.png" alt="" aria-hidden="true">
+          <span>Lua</span>
         </li>
         <li class="skill-item skill-css">
+          <img class="skill-icon" src="img/css.png" alt="" aria-hidden="true">
           <span>CSS</span>
-          <img class="skill-icon hover-scale" src="img/css.png" alt="CSS icon">
         </li>
         <li class="skill-item skill-html">
+          <img class="skill-icon" src="img/html.png" alt="" aria-hidden="true">
           <span>HTML</span>
-          <img class="skill-icon hover-scale" src="img/html.png" alt="HTML icon">
         </li>
         <li class="skill-item skill-python">
+          <img class="skill-icon" src="img/python.png" alt="" aria-hidden="true">
           <span>Python</span>
-          <img class="skill-icon hover-scale" src="img/python.png" alt="Python icon">
         </li>
       </ul>
     </section>
 
-    <section id="activities" class="section-card">
-      <h2>Favorite Activities</h2>
+    <section id="projects" class="section-card reveal">
+      <p class="eyebrow">Build Log</p>
+      <h2>Recent projects</h2>
+      <p class="section-intro">A running log of what I've shipped this term, roughly in the order I built it.</p>
+
+      <ol class="build-log">
+        <li class="log-entry reveal">
+          <div class="log-marker" aria-hidden="true"><span>01</span></div>
+          <div class="log-content">
+            <div class="log-head">
+              <h3>L'Oréal Corporate Chatbot</h3>
+              <span class="log-tags">
+                <span class="tag">CI/CD</span>
+                <span class="tag">Web App</span>
+              </span>
+            </div>
+            <p>A branded chatbot application designed for corporate integration. Built with automated deployment pipelines via GitHub Actions to ensure continuous delivery and stable builds.</p>
+            <div class="project-links">
+              <a href="#" class="btn btn-primary" target="_blank">View Live</a>
+              <a href="#" class="btn btn-secondary" target="_blank">GitHub</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="log-entry reveal">
+          <div class="log-marker" aria-hidden="true"><span>02</span></div>
+          <div class="log-content">
+            <div class="log-head">
+              <h3>NASA Space Explorer</h3>
+              <span class="log-tags">
+                <span class="tag">3D Rendering</span>
+                <span class="tag">Game Dev</span>
+              </span>
+            </div>
+            <p>An interactive space exploration experience built with immersive 3D visuals, mission-style challenges, and polished gameplay flow.</p>
+            <div class="project-links">
+              <a href="#" class="btn btn-primary" target="_blank">View Live</a>
+              <a href="#" class="btn btn-secondary" target="_blank">GitHub</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="log-entry reveal">
+          <div class="log-marker" aria-hidden="true"><span>03</span></div>
+          <div class="log-content">
+            <div class="log-head">
+              <h3>Goonsquad Racing Portal</h3>
+              <span class="log-tags">
+                <span class="tag">HTML/CSS</span>
+                <span class="tag">UI/UX</span>
+              </span>
+            </div>
+            <p>A highly responsive media landing website for a competitive racing team. Features custom HTML boilerplates, modern CSS styling, and dynamic roster layouts.</p>
+            <div class="project-links">
+              <a href="#" class="btn btn-primary" target="_blank">View Live</a>
+              <a href="#" class="btn btn-secondary" target="_blank">GitHub</a>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="activities" class="section-card reveal">
+      <p class="eyebrow">Outside the editor</p>
+      <h2>What I do when I'm not coding</h2>
       <div class="activity-grid">
         <article class="activity-card">
-          <img class="activity-image hover-scale" src="img/laptop.jpg" alt="Activity preview">
-          <h3>Software Engineering</h3>
-          <p>Simply creating websites and developing softwares.</p>
+          <img class="activity-image" src="img/laptop.jpg" alt="Activity preview">
+          <div>
+            <h3>Software engineering</h3>
+            <p>Building websites and small pieces of software just because I want to see them work.</p>
+          </div>
         </article>
         <article class="activity-card">
-          <img class="activity-image hover-scale" src="img/spotify.jpg" alt="Activity preview">
-          <h3>Music</h3>
-          <p>A relaxing way to spend my time that also helps me stay on track whenever I need a lot of focus.</p>
+          <img class="activity-image" src="img/spotify.jpg" alt="Activity preview">
+          <div>
+            <h3>Music</h3>
+            <p>A relaxing way to spend my time that also helps me stay focused when I need to lock in.</p>
+          </div>
         </article>
         <article class="activity-card">
-          <img class="activity-image hover-scale" src="img/riding.jpg" alt="Activity preview">
-          <h3>Motocross</h3>
-          <p>I'm practically in the woods every weekend trying to go as fast as possible.</p>
+          <img class="activity-image" src="img/riding.jpg" alt="Activity preview">
+          <div>
+            <h3>Motocross</h3>
+            <p>Out in the woods most weekends trying to go as fast as possible.</p>
+          </div>
         </article>
       </div>
     </section>
 
-    <section id="contact" class="section-card">
-      <h2>Contact</h2>
-      <p>Want to connect? Send me an email or find me on social media as I continue learning.</p>
-      <p><strong>Email:</strong> <a href="mailto:you@example.com">cserour@usf.edu</a></p>
-      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/christopher-serour" target="_blank">https://www.linkedin.com/in/christopher-serour-9332a8346/</a></p>
-      <p><strong>Phone Number:</strong> <a href="tel:123-456-7890">727-656-0633</a></p>
+    <section id="contact" class="section-card reveal">
+      <p class="eyebrow">Contact</p>
+      <h2>Let's talk</h2>
+      <p>Want to connect? Reach out by email, LinkedIn, or phone.</p>
+      <dl class="contact-list">
+        <div>
+          <dt>Email</dt>
+          <dd><a href="mailto:cserour06@gmail.com">cserour06@gmail.com</a></dd>
+        </div>
+        <div>
+          <dt>LinkedIn</dt>
+          <dd><a href="https://www.linkedin.com/in/christopher-serour-9332a8346/" target="_blank" rel="noopener">linkedin.com/in/christopher-serour</a></dd>
+        </div>
+        <div>
+          <dt>Phone</dt>
+          <dd><a href="tel:7276560633">727-656-0633</a></dd>
+        </div>
+      </dl>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <p>© 2026 My Portfolio. Built with simple HTML and CSS.</p>
+      <p>© 2026 Christopher Serour. Built with HTML and CSS.</p>
     </div>
   </footer>
+
+  <script>
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+      const revealEls = document.querySelectorAll('.reveal');
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15 });
+      revealEls.forEach((el) => io.observe(el));
+    } else {
+      document.querySelectorAll('.reveal').forEach((el) => el.classList.add('is-visible'));
+    }
+  </script>
 </body>
 </html>
