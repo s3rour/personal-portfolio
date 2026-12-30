@@ -1,6 +1,18 @@
-# Project 1: Build Your Personal Website with AI!
-In this project, you will leverage AI and your knowledge of HTML and CSS to build a simple, single-page personal website that will showcase your projects.
+# Christopher Serour — Personal Site
 
-You will use AI to help you brainstorm design ideas, apply web development best practices, and troubleshoot issues, bringing your vision to life on screen! 
+This repository contains my personal portfolio website. It introduces me, highlights my skills, features my Rocket Flight Simulator project, and includes ways to get in touch.
 
-Launch a Codespace to get started. **Remember to Commit and Push** your project changes to GitHub from Codespaces to prevent losing progress.
+## View the site
+
+Open `index.html` in a browser to view the website.
+
+## Built with
+
+- HTML
+- CSS
+
+## Project files
+
+- `index.html` contains the page content and links.
+- `style.css` contains the colors, layout, and responsive styles.
+- `img/` contains the images used on the site.
