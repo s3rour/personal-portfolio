@@ -1,6 +1,6 @@
 # Christopher Serour — Personal Site
 
-This repository contains my personal portfolio website. It introduces me, highlights my aerospace and software skills, and features my Orbital Mechanics Simulator and Rocket Flight Simulator projects.
+This repository contains my personal portfolio website. It introduces me, highlights my aerospace and software skills, and features my Orbital Mechanics Simulator, Rocket Flight Simulator, and production website for The Jet Ski Repair Shop.
 
 ## View the site
 

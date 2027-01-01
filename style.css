@@ -565,3 +565,25 @@ a:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+
+.project-details {
+  margin: 16px 0 0;
+  padding-left: 1.2em;
+  color: var(--muted);
+  font-size: 0.96rem;
+}
+
+.project-details li + li {
+  margin-top: 10px;
+}
+
+.project-details strong,
+.project-details li::marker {
+  color: var(--accent-dark);
+}
+
+@media (max-width: 959px) {
+  .project-topline + .preview {
+    margin-top: 16px;
+  }
+}
